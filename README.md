@@ -23,7 +23,7 @@ REST API банковского сервиса на Go с поддержкой �
 ### 2. Клонировать и настроить окружение
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/andrewkir/mephi_go_hw
 cd mephi_go_hw
 ```
 
